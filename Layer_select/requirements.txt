@@ -1,0 +1,11 @@
+torch>=2.1
+torchvision>=0.16
+transformers==4.47.1
+accelerate>=0.34.0
+qwen-vl-utils==0.0.8
+pandas>=2.0
+numpy>=1.24
+Pillow>=10.0
+matplotlib>=3.7
+seaborn>=0.13
+tqdm>=4.66
